@@ -1,3 +1,127 @@
 <resources>
-    <string name="app_name">mob3lab</string>
+    <string name="app_name">30 Days of Cyber Safety</string>
+    <string name="day_prefix">Day</string>
+    <string name="back_button">Back</string>
+    <string name="details_title">Tip Details</string>
+
+    <string name="tip_title_1">Hard passwords</string>
+    <string name="tip_short_1">Always use passwords that will have differences from passwords of other services.</string>
+    <string name="tip_full_1">Never use the same password for email and social networks. If one account is hacked, the rest will be safe. Use password managers.</string>
+
+    <string name="tip_title_2">Enable 2FA</string>
+    <string name="tip_short_2">Add an extra layer of security.</string>
+    <string name="tip_full_2">Enable two-factor authentication (2FA) wherever possible. This adds an extra step to the login process, like a code sent to your phone, making it much harder for attackers to get in.</string>
+
+    <string name="tip_title_3">Beware of Phishing</string>
+    <string name="tip_short_3">Don\'t click on suspicious links.</string>
+    <string name="tip_full_3">Be cautious of emails, texts, or messages that ask for personal information or urge you to click a link. These could be phishing attempts to steal your data. Verify the sender before acting.</string>
+
+    <string name="tip_title_4">Keep Software Updated</string>
+    <string name="tip_short_4">Install updates for your OS and apps.</string>
+    <string name="tip_full_4">Always install the latest software updates for your operating system and applications. Updates often contain critical security patches that protect you from known vulnerabilities.</string>
+
+    <string name="tip_title_5">Use Secure Wi-Fi</string>
+    <string name="tip_short_5">Avoid public Wi-Fi for sensitive tasks.</string>
+    <string name="tip_full_5">Be careful when using public Wi-Fi networks. Avoid accessing sensitive information like bank accounts. At home, secure your Wi-Fi network with a strong password (WPA2 or WPA3).</string>
+
+    <string name="tip_title_6">Check App Permissions</string>
+    <string name="tip_short_6">Review what your apps can access.</string>
+    <string name="tip_full_6">Regularly review the permissions for apps on your phone. Does a calculator app really need access to your contacts? Uninstall apps you don\'t use or trust.</string>
+
+    <string name="tip_title_7">Limit Personal Information Online</string>
+    <string name="tip_short_7">Be mindful of what you share.</string>
+    <string name="tip_full_7">Think twice before sharing personal information on social media and other websites. The more information you share, the easier it is for someone to steal your identity.</string>
+
+    <string name="tip_title_8">Back Up Your Data</string>
+    <string name="tip_short_8">Regularly back up important files.</string>
+    <string name="tip_full_8">Regularly back up your important files to an external hard drive or a secure cloud service. This protects your data from being lost if your device is stolen, lost, or hit by ransomware.</string>
+
+    <string name="tip_title_9">Securely Dispose of Data</string>
+    <string name="tip_short_9">Erase data before getting rid of devices.</string>
+    <string name="tip_full_9">Before you sell, donate, or throw away an old device, make sure to securely wipe all your personal data from it. A simple factory reset might not be enough.</string>
+
+    <string name="tip_title_10">Watch for Social Engineering</string>
+    <string name="tip_short_10">Be wary of manipulative requests.</string>
+    <string name="tip_full_10">Scammers may try to manipulate you into giving up confidential information. Be skeptical of urgent or threatening requests for information, especially over the phone or email.</string>
+
+    <string name="tip_title_11">Look for HTTPS</string>
+    <string name="tip_short_11">Ensure websites are secure.</string>
+    <string name="tip_full_11">Before entering any personal or financial information on a website, check that the URL starts with "https." This means the connection is encrypted and more secure.</string>
+
+    <string name="tip_title_12">Monitor Your Credit</string>
+    <string name="tip_short_12">Check your credit report regularly.</string>
+    <string name="tip_full_12">Regularly check your credit reports for any accounts or activity you don\'t recognize. This can be an early sign of identity theft.</string>
+
+    <string name="tip_title_13">Secure Your IoT Devices</string>
+    <string name="tip_short_13">Change default passwords on smart devices.</string>
+    <string name="tip_full_13">Change the default passwords on your smart home devices (like routers, cameras, and smart speakers). These are often easy targets for hackers if left unchanged.</string>
+
+    <string name="tip_title_14">Use a Secure Email Provider</string>
+    <string name="tip_short_14">Choose an email provider with good security features.</string>
+    <string name="tip_full_14">Use an email provider that offers features like spam filtering, phishing protection, and two-factor authentication.</string>
+
+    <string name="tip_title_15">Be Careful on Public Computers</string>
+    <string name="tip_short_15">Avoid logging into sensitive accounts on public PCs.</string>
+    <string name="tip_full_15">Avoid logging into sensitive accounts (like email or banking) on public computers, such as in libraries or hotels. If you must, make sure to log out completely when you are done.</string>
+
+    <string name="tip_title_16">Use Antivirus Software</string>
+    <string name="tip_short_16">Install and maintain antivirus protection.</string>
+    <string name="tip_full_16">Install reputable antivirus software on your computer and keep it updated. This helps protect against malware, viruses, and other threats.</string>
+
+    <string name="tip_title_17">Use a Firewall</string>
+    <string name="tip_short_17">A firewall helps block unauthorized access.</string>
+    <string name="tip_full_17">A firewall acts as a barrier between your computer and the internet, helping to block malicious traffic and prevent unauthorized access to your computer.</string>
+
+    <string name="tip_title_18">Practice Safe Browsing</string>
+    <string name="tip_short_18">Be cautious about the websites you visit.</string>
+    <string name="tip_full_18">Be mindful of the websites you visit and the files you download. Malicious websites can try to install malware on your device.</string>
+
+    <string name="tip_title_19">Manage Your Digital Footprint</string>
+    <string name="tip_short_19">Be aware of the data you leave online.</string>
+    <string name="tip_full_19">Understand that everything you do online leaves a "digital footprint." Be conscious of the information you are creating and who might see it.</string>
+
+    <string name="tip_title_20">Use a VPN</string>
+    <string name="tip_short_20">A VPN can enhance your privacy.</string>
+    <string name="tip_full_20">A Virtual Private Network (VPN) encrypts your internet traffic, making it more difficult for others to intercept your data, especially on public Wi-Fi.</string>
+
+    <string name="tip_title_21">Physically Secure Your Devices</string>
+    <string name="tip_short_21">Don\'t leave your devices unattended.</string>
+    <string name="tip_full_21">Don\'t leave your laptop or smartphone unattended in public places. Physical theft is still a major risk for data loss.</string>
+
+    <string name="tip_title_22">Use a Pop-up Blocker</string>
+    <string name="tip_short_22">Pop-ups can be malicious.</string>
+    <string name="tip_full_22">Use a pop-up blocker in your web browser. Malicious pop-ups can trick you into downloading malware or visiting phishing sites.</string>
+
+    <string name="tip_title_23">Recognize Online Scams</string>
+    <string name="tip_short_23">If it seems too good to be true, it probably is.</string>
+    <string name="tip_full_23">Be skeptical of offers that seem too good to be true, such as winning a lottery you never entered. These are common online scams.</string>
+
+    <string name="tip_title_24">Teach Children About Online Safety</string>
+    <string name="tip_short_24">Educate kids about safe internet use.</string>
+    <string name="tip_full_24">Talk to your children about online safety, including not sharing personal information and what to do if they encounter cyberbullying or inappropriate content.</string>
+
+    <string name="tip_title_25">Check Social Media Privacy Settings</string>
+    <string name="tip_short_25">Control who sees your posts.</string>
+    <string name="tip_full_25">Regularly review and adjust the privacy settings on your social media accounts to control who can see your information and posts.</string>
+
+    <string name="tip_title_26">Secure Your Home Router</string>
+    <string name="tip_short_26">Your router is the gateway to your network.</string>
+    <string name="tip_full_26">In addition to a strong Wi-Fi password, make sure the administrative password for your router\'s settings is also strong and unique.</string>
+
+    <string name="tip_title_27">Beware of Job Scams</string>
+    <string name="tip_short_27">Be cautious with online job offers.</string>
+    <string name="tip_full_27">Be wary of unsolicited job offers that ask for upfront fees or personal financial information. Legitimate employers will not ask for this.</string>
+
+    <string name="tip_title_28">Stay Safe While Gaming Online</string>
+    <string name="tip_short_28">Be careful who you interact with in games.</string>
+    <string name="tip_full_28">When gaming online, be cautious about sharing personal information with other players. Use a username that does not reveal your real name.</string>
+
+    <string name="tip_title_29">Encrypt Your Data</string>
+    <string name="tip_short_29">Encryption protects your files if they are stolen.</string>
+    <string name="tip_full_29">Consider encrypting the hard drive of your computer and your smartphone. This makes the data unreadable without the password, protecting it in case of theft.</string>
+
+    <string name="tip_title_30">Review Linked Accounts</string>
+    <string name="tip_short_30">Periodically review apps and services linked to your main accounts.</string>
+    <string name="tip_full_30">Periodically check which third-party applications and services have access to your Google, Facebook, or other accounts, and revoke access for any you no longer use or trust.</string>
+
 </resources>
